@@ -1,0 +1,53 @@
+PROJECT: Power Consumption Prediction - Zone 3
+
+OVERVIEW:
+Machine Learning model to predict Zone 3 power consumption with 99.34% accuracy.
+
+FILES INCLUDED:
+- Power_Consumption_Prediction.ipynb: Complete project code (EDA, Feature Engineering, Modeling, Validation)
+- Power.py: Streamlit web application for live predictions
+- model.pkl: Trained Linear Regression model
+- scaler_standard.pkl: Feature scaler
+- scaler_y.pkl: Target variable scaler
+- PPT: Project presentation
+
+HOW TO RUN:
+
+1. Install Required Libraries:
+   pip install streamlit scikit-learn pandas numpy plotly
+
+2. Place all files in same folder:
+   > Power.py
+   > model.pkl
+   > scaler_standard.pkl
+   > scaler_y.pkl
+
+3. Run Streamlit App:
+   streamlit run Power.py
+
+4. Open in Browser:
+   http://localhost:8501
+
+5. Make Predictions:
+   - Select Date & Time
+   - Enter Weather Data (Temperature, Humidity, Wind Speed)
+   - Input Historical Data (optional - defaults provided)
+   - Click "Predict Consumption"
+
+MODEL PERFORMANCE:
+- R² Score: 99.34%
+- MAPE: 7.48%
+- Validation: Time-Series Cross-Validation (5 folds)
+
+FEATURES USED: 20 optimized features
+- Historical consumption lags
+- Rolling averages
+- Weather conditions
+- Temporal features
+- Interactions
+
+By: Virajsinh Parmar
+
+DATE: 15-11-2025
+
+For questions or support, refer to Power_Consumption_Prediction.ipynb or PPT for detailed explanation.
